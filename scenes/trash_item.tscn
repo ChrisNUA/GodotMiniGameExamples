@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d3hs1ij7myf1p"]
+
+[ext_resource type="Texture2D" uid="uid://b83xepimmydwx" path="res://plastic_bag_PNG53.png" id="1_6eadl"]
+[ext_resource type="Script" uid="uid://biryf6uec6gpv" path="res://scripts/trash_item.gd" id="2_item_script"]
+
+[node name="TrashItem" type="TextureRect" unique_id=1808257933]
+custom_minimum_size = Vector2(56, 56)
+offset_right = 56.0
+offset_bottom = 56.0
+mouse_filter = 0
+texture = ExtResource("1_6eadl")
+expand_mode = 1
+stretch_mode = 5
+script = ExtResource("2_item_script")

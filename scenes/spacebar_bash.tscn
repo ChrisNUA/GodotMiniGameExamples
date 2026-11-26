@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://b70s77acrwu5q"]
+
+[ext_resource type="Script" uid="uid://qkp41r58lqrm" path="res://scripts/spacebar_bash.gd" id="1_bash"]
+
+[node name="SpacebarBash" type="Control" unique_id=1192231976]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bash")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=753935932]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=939135518]
+custom_minimum_size = Vector2(420, 0)
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="CounterLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=17199249]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Bashes Completed: 0"
+horizontal_alignment = 1
+
+[node name="BashBar" type="ProgressBar" parent="CenterContainer/VBoxContainer" unique_id=641932582]
+custom_minimum_size = Vector2(420, 36)
+layout_mode = 2
+step = 0.1
+
+[node name="PromptLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=441141514]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Bash SPACEBAR to fill the bar!"
+horizontal_alignment = 1
